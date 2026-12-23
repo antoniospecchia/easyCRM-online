@@ -10,7 +10,7 @@ easyCRM is a CRM for small businesses that you install on **your own hosting**. 
 
 | | |
 |---|---|
-| **Price** | £100, once, for one copy in your organisation. You install first and pay when you have seen that it runs on your hosting |
+| **Price** | £100, once, for one copy in your organisation. We do not add VAT; in the European Union the reverse charge applies. You install first and pay when you have seen that it runs on your hosting |
 | **For** | Businesses and organisations. It is not sold to private consumers |
 | **Hosting** | Yours, and not included in the price. It must run **Node.js 22.13 or newer** and **PostgreSQL 17 or newer**. We run easyCRM on SiteGround (GrowBig plan or higher), and the guide follows SiteGround step by step |
 | **A web address** | Such as `crm.yourcompany.com`, with https |
@@ -34,11 +34,16 @@ easyCRM is a CRM for small businesses that you install on **your own hosting**. 
 
 1. **Download** `easyCRM-4.0.5-customer.zip` from **[Releases](https://github.com/antoniospecchia/easyCRM-online/releases/latest)**, under **Assets**, and unzip it. Do not use the green **Code** button or the "Source code" files: the program is not in them.
 2. **Install it** by following the *easyCRM installation guide*, the PDF inside. When you finish, easyCRM shows one page only: **Activate easyCRM**.
-3. **Pay.** Press **How to pay** on that page. Then send your domain and the installation number you see there to **contact@easycrm.me**, with the name the payment comes from.
-4. **Receive your code** by email, within one working day after the payment has arrived. A bank transfer can itself take a day or more.
-5. **Enter the code**, and easyCRM opens. It does not ask for it again, not even after an update.
+3. **Pay**, as explained on **[How to pay](https://easycrm.me/how-to-pay/)**.
+4. **Send your order by email** to **contact@easycrm.me**, with:
+   - **your company's details, for the invoice:** name, address, VAT number or, if you do not have one, another proof that you are in business, and the name the payment comes from;
+   - **the product's details:** easyCRM and its version, your domain, and the installation number shown on the activation page.
+5. **Receive your code** by email, within one working day after the payment has arrived and we have these details. A bank transfer can itself take a day or more.
+6. **Enter the code**, and easyCRM opens. It does not ask for it again, not even after an update.
 
-**Refund:** within 14 days, no questions asked. You disable your copy from **Settings → About**, and send us the confirmation it gives you. Your data stays in your database.
+**Refund:** within 14 days of receiving the code, no questions asked. Save a backup, press **Disable this copy** in **Settings → About**, and ask for the refund by email with the same details and the confirmation that easyCRM shows. Your data stays in your database.
+
+By paying you accept the **[terms and conditions](https://easycrm.me/easycrm-terms/)**.
 
 ## Coming from easyCRMLite
 
@@ -61,7 +66,7 @@ easyCRM is sold, and it is not closed. The program you download is the code itse
 - A changed copy is your own responsibility: we cannot look into faults that come from the changes.
 - The activation must stay as it is, and the program, changed or not, may not be passed on, published or sold.
 
-This is what is called *source available*. It is not an open source licence, because it does not allow redistribution. The exact terms are in the [LICENSE](LICENSE). If you want a CRM that is open source, [easyCRMLite](https://github.com/antoniospecchia/easyCRM) is.
+This is what is called *source available*. It is not an open source licence, because it does not allow redistribution. The exact conditions are in the [LICENSE](LICENSE). If you want a CRM that is open source, [easyCRMLite](https://github.com/antoniospecchia/easyCRM) is.
 
 ## Problems and ideas
 
