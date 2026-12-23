@@ -1,0 +1,28 @@
+easyCRM (the online version): licence of use
+
+Copyright (c) 2025-2026 Antonio Specchia. All rights reserved.
+Published by Strategic Links London Ltd.
+
+1. This package is sold, not given away. It may be installed before it is paid
+   for, up to the page that asks for the key. The right to use it begins when
+   the price is paid and the key is received, and ends if the price is
+   refunded: the program must then be removed. The data stays with whoever
+   entered it.
+2. Whoever buys it (the "Customer") may install and use one copy for their own
+   organisation, on hosting of their choice, with any number of users, for as
+   long as they like. The key is made for the address of that copy. If the
+   address changes, the Customer may ask for a new key, free of charge.
+3. The Customer may make copies for backup and for testing, and may change the
+   program for their own use.
+4. The Customer may not sell, publish, lend or give the program, changed or
+   not, to anybody else, nor offer it to others as a service, nor remove or
+   get round the activation.
+5. Updates that are published are free for the Customer. Hosting, installation
+   and support are not included.
+6. The data the Customer keeps in the program belongs to the Customer.
+7. The program is provided "as is", without warranty of any kind, as far as
+   the law allows.
+
+The local version, easyCRMLite pg, is a separate package with its own licence
+(MIT), which does not cover this one. The libraries used by the program keep
+their own licences.
