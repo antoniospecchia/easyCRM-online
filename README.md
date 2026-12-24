@@ -28,11 +28,12 @@ easyCRM is a CRM for small businesses that you install on **your own hosting**. 
 - **Your email in each contact's history**: the messages you send and receive, read from your mailboxes. Nothing in the mailbox is moved, marked or sent
 - **Your meetings in each contact's history**, read from Google Calendar, Apple, Outlook and most others, by a private link
 - **Your tasks in your calendar**, when they have a time
+- **A User's Guide** for you and your colleagues, inside easyCRM and in the ZIP
 - **Search, saved filters, bulk actions, imports and exports** in CSV, and a backup of everything whenever you want it
 
 ## How it goes
 
-1. **Download** `easyCRM-4.0.5-customer.zip` from **[Releases](https://github.com/antoniospecchia/easyCRM-online/releases/latest)**, under **Assets**, and unzip it. Do not use the green **Code** button or the "Source code" files: the program is not in them.
+1. **Download** `easyCRM-4.0.8-customer.zip` from **[Releases](https://github.com/antoniospecchia/easyCRM-online/releases/latest)**, under **Assets**, and unzip it. Do not use the green **Code** button or the "Source code" files: the program is not in them.
 2. **Install it** by following the *easyCRM installation guide*, the PDF inside. When you finish, easyCRM shows one page only: **Activate easyCRM**.
 3. **Pay**, as explained on **[How to pay](https://easycrm.me/how-to-pay/)**.
 4. **Send your order by email** to **contact@easycrm.me**, with:
