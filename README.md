@@ -10,7 +10,7 @@ easyCRM is a CRM for small businesses that you install on **your own hosting**. 
 
 | | |
 |---|---|
-| **Price** | £100, once, for one copy in your organisation. We do not add VAT; in the European Union the reverse charge applies. You install first and pay when you have seen that it runs on your hosting |
+| **Price** | £100, once, for one copy in your organisation. We do not add VAT; in the European Union the reverse charge applies. You install it, pay, and receive the code that opens it. To try it before you pay, use [easyCRMLite](https://github.com/antoniospecchia/easyCRM) |
 | **For** | Businesses and organisations. It is not sold to private consumers |
 | **Hosting** | Yours, and not included in the price. It must run **Node.js 22.13 or newer** and **PostgreSQL 17 or newer**. We run easyCRM on SiteGround (GrowBig plan or higher), and the guide follows SiteGround step by step |
 | **A web address** | Such as `crm.yourcompany.com`, with https |
