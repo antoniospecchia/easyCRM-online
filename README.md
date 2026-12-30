@@ -24,8 +24,9 @@ easyCRM is a CRM for small businesses that you install on **your own hosting**. 
 
 - **Deals and pipelines**: a pipeline for each kind of business, with stages that have a timeframe and critical tasks, and a board where deals move from stage to stage
 - **A page for every contact, company and deal**, with its history, tasks, notes and documents (as web links)
-- **Several users, with roles**: admin, user, and an editor who adds and changes records but deletes nothing. Admins confirm their sign-in with a code on their phone
+- **Several users, with roles**: admin, user, and an editor who adds and changes records but deletes nothing. Everybody confirms the sign-in with a code on their phone
 - **Your email in each contact's history**: the messages you send and receive, read from your mailboxes. Nothing in the mailbox is moved, marked or sent
+- **People added from your emails**: put one address in BCC, or forward an email to it, and review the card before it is saved
 - **Your meetings in each contact's history**, read from Google Calendar, Apple, Outlook and most others, by a private link
 - **Your tasks in your calendar**, when they have a time
 - **A User's Guide** for you and your colleagues, inside easyCRM and in the ZIP
@@ -33,7 +34,7 @@ easyCRM is a CRM for small businesses that you install on **your own hosting**. 
 
 ## How it goes
 
-1. **Download** `easyCRM-4.0.8-customer.zip` from **[Releases](https://github.com/antoniospecchia/easyCRM-online/releases/latest)**, under **Assets**, and unzip it. Do not use the green **Code** button or the "Source code" files: the program is not in them.
+1. **Download** `easyCRM-4.0.12-customer.zip` from **[Releases](https://github.com/antoniospecchia/easyCRM-online/releases/latest)**, under **Assets**, and unzip it. Do not use the green **Code** button or the "Source code" files: the program is not in them.
 2. **Install it** by following the *easyCRM installation guide*, the PDF inside. When you finish, easyCRM shows one page only: **Activate easyCRM**.
 3. **Pay**, as explained on **[How to pay](https://easycrm.me/how-to-pay/)**.
 4. **Send your order by email** to **contact@easycrm.me**, with:
